@@ -1,0 +1,40 @@
+[PlayWM] /work/nvme/bgcr/halchaer/ascent3/cj-playwm/data/grid_l3.h5: 1000 episodes x 60 frames, 950 train / 50 held out, 5 distinct actions, device cuda
+[PlayWM] step counts from /work/nvme/bgcr/halchaer/ascent3/cj-playwm/runs/v2/l3/steps.json: {'enc_steps': 15000, 'phi_steps': 15000, 'prop_steps': 10000, 'wm_steps': 15000, 'critic_steps': 30000}
+[PlayWM] world: 140.4 ms/step, 22.9 min left in this stage
+[PlayWM] world step 6000 l_map 0.06017 l_phi 0.10519
+[PlayWM] world step 7000 l_map 0.05099 l_phi 0.08736
+[PlayWM] world step 8000 l_map 0.04550 l_phi 0.06885
+[PlayWM] world step 9000 l_map 0.04120 l_phi 0.06431
+[PlayWM] world step 10000 l_map 0.03520 l_phi 0.05481
+[PlayWM] world step 11000 l_map 0.03658 l_phi 0.05282
+[PlayWM] world step 12000 l_map 0.02596 l_phi 0.03851
+[PlayWM] world step 13000 l_map 0.02622 l_phi 0.03675
+[PlayWM] world step 14000 l_map 0.02402 l_phi 0.03189
+[PlayWM] world step 15000 l_map 0.03336 l_phi 0.03888
+[PlayWM] critic: 52.0 ms/step, 12.8 min left in this stage
+[PlayWM] critic step 16000 loss 5.59963
+[PlayWM] critic step 17000 loss 6.91183
+[PlayWM] critic step 18000 loss 6.38629
+[PlayWM] critic step 19000 loss 6.71227
+[PlayWM] critic step 20000 loss 5.59144
+[PlayWM] critic step 21000 loss 8.15114
+[PlayWM] critic step 22000 loss 8.94005
+[PlayWM] critic step 23000 loss 10.37586
+[PlayWM] critic step 24000 loss 5.89124
+[PlayWM] critic step 25000 loss 7.70910
+[PlayWM] critic step 26000 loss 13.42187
+[PlayWM] critic step 27000 loss 7.03777
+[PlayWM] critic step 28000 loss 11.98604
+[PlayWM] critic step 29000 loss 8.00955
+[PlayWM] critic step 30000 loss 19.47956
+[PlayWM] world/val_err_step1          0.0162
+[PlayWM] world/val_err_step8          0.0314
+[PlayWM] world/copy_err_step1         0.1963
+[PlayWM] world/copy_err_step8         0.6633
+[PlayWM] critic/val_steps_k0          0.5172
+[PlayWM] critic/val_steps_k1          4.2434
+[PlayWM] critic/val_steps_k2          6.0844
+[PlayWM] critic/val_steps_k4          9.0590
+[PlayWM] critic/val_steps_k8          14.2581
+[PlayWM] critic/val_steps_k16         24.2060
+[PlayWM] wrote /work/nvme/bgcr/halchaer/ascent3/cj-playwm/runs/v2/l3/playwm.pt in 40.8 min

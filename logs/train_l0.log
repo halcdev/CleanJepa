@@ -1,0 +1,91 @@
+[PlayWM] /work/nvme/bgcr/halchaer/ascent3/cj-playwm/data/grid_l0.h5: 1000 episodes x 60 frames, 950 train / 50 held out, 5 distinct actions, device cuda
+[PlayWM] encoder step 10 loss 0.91689 phi spread 0.4641
+[PlayWM] encoder step 30 loss 1.34990 phi spread 0.6471
+[PlayWM] phi_value step 10 loss 0.91736
+[PlayWM] phi_value step 30 loss 0.81153
+[PlayWM] proposer step 10 loss 0.16279
+[PlayWM] proposer step 30 loss 0.10879
+[PlayWM] world step 10 l_map 0.96612 l_phi 2.60290
+[PlayWM] world step 30 l_map 0.76591 l_phi 2.22677
+[PlayWM] critic step 10 loss 0.30523
+[PlayWM] critic step 30 loss 0.78535
+[PlayWM] probe ms/step encoder 89.9 encode_all_s 5.4 phi_value 14.3 proposer 6.7 world 117.7 critic 34.4 peak_gb 3.1; steps enc_steps 15000, phi_steps 15000, prop_steps 10000, wm_steps 5000, critic_steps 15000; projected training 45.6 min
+[PlayWM] encoder: 93.9 ms/step, 23.2 min left in this stage
+[PlayWM] encoder step 1000 loss 0.97946 phi spread 0.8701
+[PlayWM] encoder step 2000 loss 2.60196 phi spread 0.8697
+[PlayWM] encoder step 3000 loss 3.89007 phi spread 0.8630
+[PlayWM] encoder step 4000 loss 3.88118 phi spread 0.8466
+[PlayWM] encoder step 5000 loss 4.74394 phi spread 0.8407
+[PlayWM] encoder step 6000 loss 7.99789 phi spread 0.8336
+[PlayWM] encoder step 7000 loss 10.57031 phi spread 0.8193
+[PlayWM] encoder step 8000 loss 10.76939 phi spread 0.8091
+[PlayWM] encoder step 9000 loss 9.86469 phi spread 0.8020
+[PlayWM] encoder step 10000 loss 9.56326 phi spread 0.8011
+[PlayWM] encoder step 11000 loss 10.21140 phi spread 0.7911
+[PlayWM] encoder step 12000 loss 6.78886 phi spread 0.7885
+[PlayWM] encoder step 13000 loss 11.66423 phi spread 0.7751
+[PlayWM] encoder step 14000 loss 13.05906 phi spread 0.7707
+[PlayWM] encoder step 15000 loss 14.02569 phi spread 0.7721
+[PlayWM] phi_value: 11.3 ms/step, 2.8 min left in this stage
+[PlayWM] phi_value step 1000 loss 0.74720
+[PlayWM] phi_value step 2000 loss 2.00525
+[PlayWM] phi_value step 3000 loss 3.15978
+[PlayWM] phi_value step 4000 loss 4.94515
+[PlayWM] phi_value step 5000 loss 5.77637
+[PlayWM] phi_value step 6000 loss 6.91169
+[PlayWM] phi_value step 7000 loss 7.70078
+[PlayWM] phi_value step 8000 loss 9.21550
+[PlayWM] phi_value step 9000 loss 8.04666
+[PlayWM] phi_value step 10000 loss 11.14564
+[PlayWM] phi_value step 11000 loss 10.68398
+[PlayWM] phi_value step 12000 loss 13.81394
+[PlayWM] phi_value step 13000 loss 13.93166
+[PlayWM] phi_value step 14000 loss 12.46748
+[PlayWM] phi_value step 15000 loss 13.12217
+[PlayWM] proposer: 5.5 ms/step, 0.9 min left in this stage
+[PlayWM] proposer step 1000 loss 0.16049
+[PlayWM] proposer step 2000 loss 0.14673
+[PlayWM] proposer step 3000 loss 0.14932
+[PlayWM] proposer step 4000 loss 0.15018
+[PlayWM] proposer step 5000 loss 0.15550
+[PlayWM] proposer step 6000 loss 0.14732
+[PlayWM] proposer step 7000 loss 0.14684
+[PlayWM] proposer step 8000 loss 0.15424
+[PlayWM] proposer step 9000 loss 0.14018
+[PlayWM] proposer step 10000 loss 0.14013
+[PlayWM] world: 147.9 ms/step, 11.8 min left in this stage
+[PlayWM] world step 1000 l_map 0.06827 l_phi 0.08957
+[PlayWM] world step 2000 l_map 0.02654 l_phi 0.03896
+[PlayWM] world step 3000 l_map 0.01939 l_phi 0.02173
+[PlayWM] world step 4000 l_map 0.01159 l_phi 0.01449
+[PlayWM] /work/nvme/bgcr/halchaer/ascent3/cj-playwm/data/grid_l0.h5: 1000 episodes x 60 frames, 950 train / 50 held out, 5 distinct actions, device cuda
+[PlayWM] step counts from /work/nvme/bgcr/halchaer/ascent3/cj-playwm/runs/main/l0/steps.json: {'enc_steps': 15000, 'phi_steps': 15000, 'prop_steps': 10000, 'wm_steps': 5000, 'critic_steps': 15000}
+[PlayWM] world: 120.5 ms/step, 1.6 min left in this stage
+[PlayWM] world step 5000 l_map 0.01166 l_phi 0.02087
+[PlayWM] critic: 41.1 ms/step, 10.1 min left in this stage
+[PlayWM] critic step 1000 loss 0.78356
+[PlayWM] critic step 2000 loss 1.87580
+[PlayWM] critic step 3000 loss 2.69047
+[PlayWM] critic step 4000 loss 3.61141
+[PlayWM] critic step 5000 loss 4.53426
+[PlayWM] critic step 6000 loss 7.32370
+[PlayWM] critic step 7000 loss 7.68007
+[PlayWM] critic step 8000 loss 9.00856
+[PlayWM] critic step 9000 loss 11.11537
+[PlayWM] critic step 10000 loss 10.19530
+[PlayWM] critic step 11000 loss 11.78313
+[PlayWM] critic step 12000 loss 13.75176
+[PlayWM] critic step 13000 loss 10.70174
+[PlayWM] critic step 14000 loss 13.04593
+[PlayWM] critic step 15000 loss 13.76519
+[PlayWM] world/val_err_step1          0.0112
+[PlayWM] world/val_err_step8          0.0144
+[PlayWM] world/copy_err_step1         0.1488
+[PlayWM] world/copy_err_step8         0.3696
+[PlayWM] critic/val_steps_k0          1.0078
+[PlayWM] critic/val_steps_k1          8.0447
+[PlayWM] critic/val_steps_k2          11.3137
+[PlayWM] critic/val_steps_k4          15.6840
+[PlayWM] critic/val_steps_k8          20.9564
+[PlayWM] critic/val_steps_k16         26.9123
+[PlayWM] wrote /work/nvme/bgcr/halchaer/ascent3/cj-playwm/runs/main/l0/playwm.pt in 14.7 min

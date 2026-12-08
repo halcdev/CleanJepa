@@ -1,0 +1,6 @@
+l0 B s05final
+l1 A s05final
+l2 B s05min
+l3 B s05final
+l4 A s05final
+l5 B s05final
